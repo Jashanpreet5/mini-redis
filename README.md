@@ -1,4 +1,4 @@
-# mini-redis-cpp
+# mini-redis
 
 A thread-safe, persistent, in-memory key-value store in C++17 (no external libraries) with a TCP server.
 
