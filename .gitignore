@@ -1,0 +1,10 @@
+server
+bench
+tests
+tests_tsan
+tests_asan
+*.exe
+*.o
+*.wal
+*.wal.tmp
+*.log
